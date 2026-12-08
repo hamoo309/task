@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Doctor Appointment Form</title>
+</head>
+<body>
+    <table>
+        <tr>
+
+            <td>
+                <img src="img/New Bitmap image.bmp" alt="Doctor" height="480">
+            </td>
+
+            <td width="400">
+                <h1 align="center">Doctor Appointment Form</h1>
+                <hr color="red" size="2">
+
+                <form action="#" method="post">
+                    <table cellpadding="10">
+                        <tr>
+                            <td>Appointment Date</td>
+                            <td>
+                                <input type="date" name="appointment_date" value="">
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td>Appointment Time</td>
+                            <td>
+                                <input type="time" name="appointment_time" value="">
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td>Name</td>
+                            <td>
+                                <input type="text" name="first_name" value="" placeholder="First" size="14">
+                                <input type="text" name="last_name" value="" placeholder="Last" size="14">
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td>Gender</td>
+                            <td>
+                                Male <input type="radio" name="gender" value="male">
+                                Female <input type="radio" name="gender" value="female" >
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td>Phone</td>
+                            <td>
+                                <input type="tel" name="phone" value="" placeholder="####" size="14">
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td>Address</td>
+                            <td>
+                                <input type="text" name="city" value="" placeholder="city" size="14">
+                                <input type="text" name="state" value="" placeholder="state" size="14">
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td>Your Query</td>
+                            <td>
+                                <textarea name="query" cols="30" rows="3"></textarea>
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td>Appointment Type</td>
+                            <td>
+                                Select which appointment type(s) you require<br>
+                                <input type="checkbox" name="appointment_type" value="cervix_checkup" id="cervix" >
+                                <label for="cervix">Cervix checkup</label><br>
+
+                                <input type="checkbox" name="appointment_type" value="heart_checkup" id="heart" >
+                                <label for="heart">Heart checkup</label><br>
+
+                                <input type="checkbox" name="appointment_type" value="eye_checkup" id="eye">
+                                <label for="eye">Eye check-up</label><br>
+
+                                <input type="checkbox" name="appointment_type" value="hearing_test" id="hearing">
+                                <label for="hearing">Hearing Test</label>
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td></td>
+                            <td>
+                                <input type="submit" name="send" value="Send">
+                            </td>
+                        </tr>
+                    </table>
+                </form>
+            </td>
+        </tr>
+    </table>
+</body>
+</html>
